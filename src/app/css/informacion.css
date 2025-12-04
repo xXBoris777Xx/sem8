@@ -1,0 +1,198 @@
+/* ========================================= */
+/* ESTILOS GENERALES Y FONDO */
+/* ========================================= */
+body {
+    background: linear-gradient(180deg, #1f1f1f, #2b2b2b);
+    color: #f6e5c5;
+    font-family: "Poppins", sans-serif;
+    /* Para centrar contenido si no lo haces en el HTML */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* ========================================= */
+/* LOGO */
+/* ========================================= */
+.logo {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    overflow: hidden;
+    border: 4px solid #e6c77f; /* borde dorado */
+    box-shadow: 0 0 20px rgba(230, 199, 127, 0.4);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.logo:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 35px rgba(230, 199, 127, 0.8);
+}
+
+/* ========================================= */
+/* ANIMACIONES Y TÍTULO */
+/* ========================================= */
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 1.3s ease forwards;
+}
+
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+.titulo {
+    margin-top: 50px; /* Reduje el margen superior para mejor visualización */
+    font-size: 35px;
+    /* Color ajustado para el fondo oscuro */
+    color: #ffda7a; 
+    text-shadow: 0 1px 5px rgba(0,0,0,0.5);
+}
+
+/* Nota: .info-section no se está usando en el HTML que me diste (usa .card),
+         pero lo dejo por si lo necesitas más tarde */
+.info-section {
+    width: 80%;
+    background: rgba(255, 255, 255, 0.85);
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    backdrop-filter: blur(6px);
+}
+
+/* ========================================= */
+/* --- TARJETAS DE INFORMACIÓN (CARD) --- */
+/* ========================================= */
+.card {
+    background: #2d2d2d; /* Fondo oscuro elegante */
+    padding: 25px;
+    border-radius: 18px;
+    /* Hice el margin horizontal 'auto' para que centre bien */
+    margin: 25px auto; 
+    width: 90%;
+    max-width: 650px;
+    color: #f1e2b8; /* Dorado suave */
+    font-family: "Poppins", sans-serif;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.40);
+
+    /* Mantenemos las animaciones de .card */
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity .7s ease, transform .7s ease;
+}
+
+/* --- TÍTULOS --- */
+.card h2 {
+    font-size: 26px;
+    font-weight: bold;
+    color: #ffda7a; /* Dorado fuerte */
+    margin-bottom: 10px;
+    border-bottom: 2px solid rgba(255, 218, 122, 0.3); /* Separador suave */
+    padding-bottom: 8px;
+}
+
+/* --- PÁRRAFOS --- */
+.card p {
+    color: #f5eccd;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* ========================================= */
+/* --- NUEVOS ESTILOS: HORARIOS Y UBICACIÓN --- */
+/* ========================================= */
+
+.info-bloque {
+    margin-bottom: 20px;
+    padding: 15px;
+    /* Usamos el borde dorado para destacar dentro de la tarjeta oscura */
+    border: 1px solid rgba(255, 218, 122, 0.4); 
+    border-left: 5px solid #ffda7a; /* Línea dorada más gruesa */
+    background: rgba(0, 0, 0, 0.2); /* Ligero contraste dentro de la tarjeta */
+    border-radius: 5px;
+}
+
+.info-bloque h3 {
+    color: #f1e2b8; /* Dorado suave para los subtítulos */
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+/* Párrafos de horarios y dirección */
+.info-bloque p {
+    color: #f5eccd;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.enlace-mapa {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 15px;
+    background: #ffda7a; /* Botón dorado */
+    color: #2d2d2d; /* Texto oscuro */
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.enlace-mapa:hover {
+    background: #f1e2b8;
+    transform: translateY(-2px);
+}
+
+/* ========================================= */
+/* --- NUEVOS ESTILOS: TESTIMONIOS --- */
+/* ========================================= */
+
+.testimonio {
+    margin: 20px 0;
+    padding: 15px;
+    border-bottom: 1px solid rgba(255, 218, 122, 0.2);
+}
+
+/* La cita principal */
+.testimonio .cita {
+    font-style: italic;
+    color: #f5eccd;
+    font-size: 16px;
+    margin-bottom: 5px;
+    padding-left: 10px;
+    border-left: 3px solid #ffda7a;
+}
+
+/* El nombre del autor */
+.testimonio .autor {
+    text-align: right;
+    font-weight: 500;
+    color: #e6c77f; /* Dorado */
+    font-size: 15px;
+    margin: 0;
+}
+
+/* ========================================= */
+/* BOTÓN VOLVER */
+/* ========================================= */
+.volver {
+    display: inline-block;
+    margin: 30px;
+    padding: 12px 25px;
+    background: #e6c77f; /* Botón dorado/claro para contraste */
+    color: #2d2d2d; /* Texto oscuro */
+    font-weight: bold;
+    border-radius: 20px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.volver:hover {
+    background: #ffda7a;
+    transform: scale(1.05);
+}

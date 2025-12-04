@@ -1,0 +1,168 @@
+/* --- CONFIGURACIÓN GENERAL Y FUENTE --- */
+body {
+    /* Fondo oscuro, tipo terciopelo o pizarra, muy elegante */
+    background-color: #1c1c1c; 
+    color: #f0ead6; /* Color crema/beige para el texto (alto contraste) */
+    font-family: 'Roboto', sans-serif; /* Fuente base */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+/* --- CONTENEDOR PRINCIPAL --- */
+.horario-container {
+    background-color: #2b2b2b; /* Fondo ligeramente más claro que el body */
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); /* Sombra intensa y lujosa */
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    border-top: 3px solid #b8860b; /* Línea decorativa dorada */
+}
+
+h1 {
+    font-family: 'Playfair Display', serif; /* Fuente serif para el título */
+    color: #ffd700; /* Color dorado brillante para el título */
+    margin-bottom: 10px;
+    font-size: 2.2em;
+    letter-spacing: 2px;
+}
+
+.lema {
+    color: #ccc;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+/* --- TABLA DE HORARIO --- */
+.horario-restaurante {
+    width: 100%;
+    border-collapse: separate; 
+    border-spacing: 0 10px; /* Espacio entre filas */
+    margin-top: 20px;
+}
+
+/* Estilo del encabezado */
+thead th {
+    background-color: #383838;
+    color: #ffd700; /* Texto dorado */
+    padding: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 700;
+    border: none;
+    text-align: center;
+}
+
+/* Estilo de las celdas (cuerpo) */
+.horario-fila td {
+    background-color: #333; /* Fondo de la fila en gris oscuro */
+    padding: 18px;
+    border: none;
+    text-align: center;
+    color: #f0ead6;
+}
+
+/* Borde redondeado para las filas */
+.horario-fila td:first-child {
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+.horario-fila td:last-child {
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+/* --- ANIMACIÓN SUAVE POR FILA --- */
+.horario-fila {
+    /* TRANSICIÓN: Aplicamos una transición muy suave y lenta (0.5s) a todas las propiedades */
+    transition: all 0.5s ease-in-out; 
+    cursor: pointer;
+}
+
+.horario-fila:hover {
+    /* Efecto al pasar el ratón */
+    background-color: #444; /* Color de fondo sutilmente más claro */
+    transform: translateY(-3px) scale(1.01); /* Se mueve ligeramente hacia arriba y agranda un poco */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3); /* Sombra alzada */
+    z-index: 10;
+}
+
+/* --- ESTILOS ESPECÍFICOS DE FILA --- */
+.dia-especial td {
+    background-color: #4b3832; /* Tono marrón oscuro para días especiales */
+    color: #ffd700;
+    font-weight: 700;
+}
+
+.dia-cerrado td {
+    background-color: #382c2c; 
+    color: #e74c3c; /* Rojo elegante y apagado para "Cerrado" */
+    font-style: italic;
+    font-weight: 700;
+}
+
+.dia-cerrado:hover {
+    /* La fila cerrada también tiene animación, pero diferente */
+    transform: scale(1.02);
+    box-shadow: 0 4px 10px rgba(231, 76, 60, 0.2);
+}
+
+
+/* --- BOTÓN VOLVER AL INICIO --- */
+.btn-inicio {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: #b8860b; /* Dorado */
+    color: #1c1c1c; /* Texto oscuro */
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9em;
+    /* Transición suave para el botón */
+    transition: background-color 0.3s ease, transform 0.3s ease; 
+}
+
+.btn-inicio:hover {
+    background-color: #ffd700; /* Dorado más claro */
+    transform: scale(1.05);
+}
+/* --- ESTILO Y ANIMACIÓN PARA EL BOTÓN VOLVER --- */
+
+.btn-volver {
+    /* Posición: Lo centramos en la parte superior del contenedor */
+    display: inline-block;
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%); /* Centrarlo horizontalmente */
+    
+    /* Estilo elegante */
+    color: #ffd700; /* Color dorado */
+    text-decoration: none; /* Quitar el subrayado por defecto */
+    font-size: 1em;
+    padding: 8px 15px;
+    border: 1px solid #b8860b; /* Borde sutil dorado */
+    border-radius: 5px;
+    background-color: transparent; /* Fondo transparente */
+    letter-spacing: 1px;
+    
+    /* Animación Suave (0.4 segundos) */
+    transition: all 0.4s ease-in-out; 
+}
+
+.btn-volver:hover {
+    /* Efecto Hover: Rellenamos el botón de color dorado y elevamos la sombra */
+    background-color: #ffd700; 
+    color: #1c1c1c; /* El texto se vuelve oscuro para contrastar */
+    border-color: #ffd700;
+    box-shadow: 0 4px 10px rgba(255, 215, 0, 0.3); /* Sombra suave dorada */
+    transform: translateX(-50%) scale(1.05); /* Se agranda un poco */
+}
